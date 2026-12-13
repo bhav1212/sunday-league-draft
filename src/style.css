@@ -1,0 +1,91 @@
+:root {
+	background: #f4f3e8;
+	color: #182f20;
+	font:
+		16px / 1.5 system-ui,
+		sans-serif;
+}
+main {
+	max-width: 1060px;
+	margin: 32px auto;
+	padding: 0 18px;
+}
+h1 {
+	font-size: clamp(42px, 8vw, 88px);
+	line-height: 1;
+	letter-spacing: -0.07em;
+	margin: 8px 0;
+}
+header {
+	border-top: 8px solid #185a3d;
+}
+header span {
+	font-weight: bold;
+}
+.board {
+	display: grid;
+	grid-template-columns: 1fr 1.7fr;
+	gap: 22px;
+}
+.board label {
+	display: grid;
+	gap: 4px;
+	margin: 9px 0;
+}
+input,
+textarea,
+select,
+button {
+	font: inherit;
+	max-width: 100%;
+}
+textarea {
+	font-family: monospace;
+}
+button {
+	padding: 7px 12px;
+	border: 0;
+	background: #174e36;
+	color: white;
+	cursor: pointer;
+	margin: 3px;
+}
+button:disabled {
+	opacity: 0.5;
+}
+#pitch {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	background: repeating-linear-gradient(
+		90deg,
+		#306c49 0 12.5%,
+		#397953 12.5% 25%
+	);
+	color: white;
+	border: 7px solid #d5dac5;
+	outline: 1px solid #466a48;
+	min-height: 290px;
+}
+#pitch div {
+	padding: 12px;
+}
+#pitch div + div {
+	border-left: 2px solid #d8e9da;
+}
+#pitch h2 {
+	border-bottom: 1px solid white;
+	margin-top: 3px;
+}
+ol {
+	padding-left: 22px;
+}
+details {
+	margin-top: 24px;
+	border-top: 1px solid;
+	padding: 14px 0;
+}
+@media (max-width: 650px) {
+	.board {
+		grid-template-columns: 1fr;
+	}
+}
